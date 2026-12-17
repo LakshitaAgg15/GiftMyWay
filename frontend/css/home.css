@@ -183,6 +183,27 @@ header {
   padding: 8px 12px;
 }
 
+/* Dark mode toggle button */
+#themeToggle {
+  background: transparent;
+  border: 2px solid var(--secondary-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#themeToggle:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
 #search,
 #searchMenu {
   padding: 10px 12px;
@@ -1464,4 +1485,52 @@ header {
 html, body {
   margin: 0;
   padding: 0;
+}
+
+/* Dark mode styles */
+html[data-theme="dark"] body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2 {
+    color: #f1f1f1;
+}
+
+html[data-theme="dark"] .gift-category-section,
+html[data-theme="dark"] .gift-section {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+
+html[data-theme="dark"] .category-title,
+html[data-theme="dark"] .gift-section h2,
+html[data-theme="dark"] .cat-label {
+    color: #f1f1f1;
+}
+
+html[data-theme="dark"] .gift-card {
+    background-color: #292929;
+    border-color: #444;
+    color: #f1f1f1;
+}
+
+html[data-theme="dark"] .gift-card:hover {
+    background-color: #383838;
+}
+
+html[data-theme="dark"] .category-card {
+    background-color: #292929;
+    color: #f1f1f1;
+}
+
+html[data-theme="dark"] .dashboard-container {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+/* Improve Customize Your Gift heading visibility */
+:root[data-theme="dark"] #customizeGiftTitle {
+    color: #222222 !important;
+    font-weight: 700;
 }

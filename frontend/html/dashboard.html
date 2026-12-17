@@ -321,17 +321,28 @@
           margin: 0 !important;
         }
       }
+      /* Improve profile name visibility in dark mode */
+:root[data-theme="dark"] #dashName {
+    color: #222222 !important;
+    font-weight: 700;
+}
     </style>
   </head>
   <body>
-    <header>
-      <h1>User Dashboard</h1>
-      <nav>
+    
+    
+<header>
+    <h1>User Dashboard</h1>
+    <nav>
         <a href="../../index.html">Home</a>
-
         <a href="#logout">Logout</a>
-      </nav>
-    </header>
+
+        <button type="button" id="themeToggle" aria-label="Switch to dark mode">
+            🌙
+        </button>
+    </nav>
+</header>
+
 
     <div class="dashboard-container">
       <!-- Profile Card -->
@@ -729,7 +740,10 @@
           init();
         }
       })();
+      
     </script>
+    <script src="../js/theme.js"></script>
+    
   </body>
 </html>
 

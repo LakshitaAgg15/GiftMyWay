@@ -81,24 +81,29 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+
 // edit profile javascript
-document.getElementById("editProfileForm").addEventListener("submit", function(event) {
-    event.preventDefault(); // Prevent the default form submission
+const editProfileForm = document.getElementById("editProfileForm");
 
-    // Get the form values
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const phone = document.getElementById("phone").value;
-    const profilePhoto = document.getElementById("profilePhoto").files[0];
+if (editProfileForm) {
+    editProfileForm.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-    // Log the details (for now) to confirm they're being collected
-    console.log("Name:", name);
-    console.log("Email:", email);
-    console.log("Phone:", phone);
-    if (profilePhoto) {
-        console.log("Profile Photo:", profilePhoto.name);
-    }
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const phone = document.getElementById("phone").value;
+        const profilePhoto = document.getElementById("profilePhoto").files[0];
 
-    // Here, you could add code to save the data to local storage, a database, or send it to an API
-    alert("Profile updated successfully!");
-});
+        console.log("Name:", name);
+        console.log("Email:", email);
+        console.log("Phone:", phone);
+
+        if (profilePhoto) {
+            console.log("Profile Photo:", profilePhoto.name);
+        }
+
+        alert("Profile updated successfully!");
+    });
+}
+
+
