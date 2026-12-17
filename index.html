@@ -70,10 +70,17 @@
           </li>
           <input type="text" id="searchMenu" placeholder="Search products..." />
         </ul>
-        <div class="right-side">
-          <input type="text" id="search" placeholder="Search products..." />
-          <div id="menu"><i class="fa-solid fa-bars"></i></div>
-        </div>
+        
+<div class="right-side">
+  <input type="text" id="search" placeholder="Search products..." />
+
+  <button type="button" id="themeToggle" aria-label="Switch to dark mode">
+    🌙
+  </button>
+
+  <div id="menu"><i class="fa-solid fa-bars"></i></div>
+</div>
+
       </nav>
     </header>
 
@@ -237,7 +244,7 @@
       </svg>
     </div>
 
-    <h2>Customize Your Gift</h2>
+    <h2 id="customizeGiftTitle">Customize Your Gift</h2>
 
     <p>
       Craft a personalized gift that reflects emotion, style, and uniqueness.  
@@ -526,5 +533,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     <script src="./frontend/js/homepage.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="frontend/js/theme.js"></script>
   </body>
 </html>

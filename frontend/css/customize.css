@@ -402,3 +402,8 @@ textarea#gift-message:focus {
     max-width: 100%;
   }
 }
+
+:root[data-theme="dark"] #customGiftBoxTitle {
+    color: #ff9999 !important;
+    font-weight: 700;
+}

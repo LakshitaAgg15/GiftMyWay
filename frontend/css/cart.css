@@ -127,3 +127,55 @@ body {
 .checkout-btn:hover {
   background: #333;
 }
+/* Dark Mode */
+:root[data-theme="dark"] body {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+:root[data-theme="dark"] .cart-container {
+    background: #292929;
+    color: #f5f5f5;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="dark"] .cart-item {
+    background: #383838;
+    border-color: #555;
+    color: #f5f5f5;
+}
+
+:root[data-theme="dark"] .item-details,
+:root[data-theme="dark"] .cart-container h1,
+:root[data-theme="dark"] .item-price,
+:root[data-theme="dark"] .qty-number,
+:root[data-theme="dark"] .total-label {
+    color: #f5f5f5;
+}
+
+:root[data-theme="dark"] .qty-btn {
+    background: #555;
+    color: white;
+}
+
+:root[data-theme="dark"] .qty-btn:hover {
+    background: #777;
+}
+
+:root[data-theme="dark"] .cart-summary {
+    border-color: #555;
+}
+
+:root[data-theme="dark"] .checkout-btn {
+    background: #e06a6a;
+    color: white;
+}
+
+:root[data-theme="dark"] .checkout-btn:hover {
+    background: #f17b7b;
+}
+
+/* Theme toggle button */
+#themeToggle {
+    cursor: pointer;
+}
