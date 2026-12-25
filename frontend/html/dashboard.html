@@ -321,6 +321,74 @@
           margin: 0 !important;
         }
       }
+
+/* =====================================
+   DASHBOARD DARK MODE
+===================================== */
+
+body.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-theme .dashboard-container {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+body.dark-theme .profile-section,
+body.dark-theme .order-history {
+    background-color: #292929;
+    color: #ffffff;
+}
+
+body.dark-theme .profile-info h2,
+body.dark-theme .profile-info p,
+body.dark-theme .profile-info p strong,
+body.dark-theme .order-history h3 {
+    color: #ffffff;
+}
+
+body.dark-theme th,
+body.dark-theme td {
+    background-color: #292929;
+    color: #ffffff;
+    border-color: #555;
+}
+
+body.dark-theme tr:hover {
+    background-color: #383838;
+}
+
+body.dark-theme .modal {
+    background-color: #292929;
+    color: #ffffff;
+}
+
+body.dark-theme .input-group label {
+    color: #ffffff;
+}
+
+body.dark-theme .input-group input {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #555;
+}
+
+body.dark-theme .input-group input::placeholder {
+    color: #bbbbbb;
+}
+/* Improve dashboard heading visibility in dark mode */
+body.dark-theme h1 {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+body.dark-theme h2,
+body.dark-theme h3 {
+    color: #f1f1f1 !important;
+}
+
     </style>
   </head>
   <body>
@@ -730,6 +798,7 @@
         }
       })();
     </script>
+    <script src="../js/homepage.js"></script>
   </body>
 </html>
 
