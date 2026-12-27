@@ -78,41 +78,63 @@ Our curated collection makes celebrating the new arrival effortless.</p>
     </div> 
 </section>
 
-<!-- Women's Product Categories Bar -->
-<section class="product-categories women-categories">
-  <div class="category">
-    <img src="assets/anniversaryGifts/blanket.webp" alt="Beauty">
-    <span class="hover-text">Blankets</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/cakewebp.webp" alt="Jewelry">
-    <span class="hover-text">Diaper Cake</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/OIP.webp" alt="Handbag">
-    <span class="hover-text">Baby Clothes Set</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/download.webp" alt="Perfume">
-    <span class="hover-text">Soft Toys</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/download (1).webp" alt="Candles">
-    <span class="hover-text">Baby Feeding Set </span>
-  </div>
+<!-- Baby Shower Product Categories -->
+<section class="product-categories baby-categories">
+    <button class="category" type="button" data-category="blankets" aria-pressed="false">
+        <img src="assets/anniversaryGifts/blanket.webp" alt="Blankets">
+        <span class="hover-text">Blankets</span>
+    </button>
+
+    <button class="category" type="button" data-category="diaper-cake" aria-pressed="false">
+        <img src="assets/anniversaryGifts/cakewebp.webp" alt="Diaper Cake">
+        <span class="hover-text">Diaper Cake</span>
+    </button>
+
+    <button class="category" type="button" data-category="baby-clothes" aria-pressed="false">
+        <img src="assets/anniversaryGifts/OIP.webp" alt="Baby Clothes Set">
+        <span class="hover-text">Baby Clothes Set</span>
+    </button>
+
+    <button class="category" type="button" data-category="soft-toys" aria-pressed="false">
+        <img src="assets/anniversaryGifts/download.webp" alt="Soft Toys">
+        <span class="hover-text">Soft Toys</span>
+    </button>
+
+    <button class="category" type="button" data-category="feeding-set" aria-pressed="false">
+        <img src="assets/anniversaryGifts/download (1).webp" alt="Baby Feeding Set">
+        <span class="hover-text">Baby Feeding Set</span>
+    </button>
 </section>
 
 
     <!-- Search Bar -->
 <section class="search-section py-3 bg-light text-center">
-    <input type="text" id="productSearch" placeholder="Search for gifts..." class="form-control w-50 mx-auto">
+     <input type="text" id="productSearch"
+        placeholder="Search for gifts..."
+        class="form-control w-50 mx-auto">
+
+    <div class="filter-controls mt-3 d-flex justify-content-center gap-3">
+        <select id="priceFilter" class="form-select w-auto">
+            <option value="all">All Prices</option>
+            <option value="under-500">Under ₹500</option>
+            <option value="500-999">₹500 – ₹999</option>
+            <option value="1000-2000">₹1,000 – ₹2,000</option>
+            <option value="above-2000">Above ₹2,000</option>
+        </select>
+
+        <button type="button" id="clearFilters"
+            class="btn btn-outline-secondary">
+            Clear All Filters
+        </button>
+    </div>
 </section>
 
 
     <div class="album py-5 light-pink-bg"> 
         <div class="container"> 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"> 
-                <div class="col"> <div class="card shadow-sm"> 
+                <div class="col" data-category="blankets"> 
+                    <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/blanket.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
                         <p><strong>Personalized Baby Blanket</strong></p> 
@@ -129,7 +151,7 @@ Our curated collection makes celebrating the new arrival effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="diaper-cake"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/cakewebp.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                      <div class="card-body">
@@ -144,7 +166,7 @@ Our curated collection makes celebrating the new arrival effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="baby-clothes"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/OIP.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -159,7 +181,7 @@ Our curated collection makes celebrating the new arrival effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="soft-toys"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -175,7 +197,7 @@ Our curated collection makes celebrating the new arrival effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="feeding-set"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download (1).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -191,7 +213,7 @@ Our curated collection makes celebrating the new arrival effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="bath-kit"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download (2).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -255,23 +277,98 @@ Our curated collection makes celebrating the new arrival effortless.</p>
     </footer>
 
 <script>
-    const searchInput = document.getElementById('productSearch');
-    const productCards = document.querySelectorAll('.album .col');
+const searchInput = document.getElementById('productSearch');
+const productCards = document.querySelectorAll('.album .col');
+const categoryButtons = document.querySelectorAll('.baby-categories .category');
+const priceFilter = document.getElementById('priceFilter');
+const clearFilters = document.getElementById('clearFilters');
 
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
+let selectedCategory = 'all';
 
-        productCards.forEach(card => {
-            const productName = card.querySelector('p strong').textContent.toLowerCase();
-            const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+// Main filtering function
+function filterProducts() {
+    const query = searchInput.value.toLowerCase().trim();
+    const selectedPrice = priceFilter.value;
 
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
-        });
+    productCards.forEach(card => {
+        const productName = card.querySelector('p strong').textContent.toLowerCase();
+        const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+        const category = card.dataset.category;
+
+        const priceText = card.querySelector('.btn-group small').textContent;
+        const price = Number(priceText.replace(/[^\d.]/g, ''));
+
+        // Search filter
+        const matchesSearch =
+            productName.includes(query) ||
+            productDesc.includes(query);
+
+        // Category filter
+        const matchesCategory =
+            selectedCategory === 'all' ||
+            category === selectedCategory;
+
+        // Price filter
+        let matchesPrice = true;
+
+        if (selectedPrice === 'under-500') {
+            matchesPrice = price < 500;
+        } else if (selectedPrice === '500-999') {
+            matchesPrice = price >= 500 && price < 1000;
+        } else if (selectedPrice === '1000-2000') {
+            matchesPrice = price >= 1000 && price <= 2000;
+        } else if (selectedPrice === 'above-2000') {
+            matchesPrice = price > 2000;
+        }
+
+        card.style.display =
+            matchesSearch && matchesCategory && matchesPrice
+                ? ''
+                : 'none';
     });
+}
+
+// Category selection
+categoryButtons.forEach(button => {
+    button.addEventListener('click', function () {
+        const category = this.dataset.category;
+
+        if (selectedCategory === category) {
+            selectedCategory = 'all';
+        } else {
+            selectedCategory = category;
+        }
+
+        categoryButtons.forEach(btn => {
+            const isSelected = btn.dataset.category === selectedCategory;
+
+            btn.classList.toggle('active', isSelected);
+            btn.setAttribute('aria-pressed', isSelected);
+        });
+
+        filterProducts();
+    });
+});
+
+// Search filter
+searchInput.addEventListener('input', filterProducts);
+
+// Price filter
+priceFilter.addEventListener('change', filterProducts);
+
+// Clear all filters
+clearFilters.addEventListener('click', function () {
+    searchInput.value = '';
+    priceFilter.value = 'all';
+    selectedCategory = 'all';
+
+    categoryButtons.forEach(button => {
+        button.classList.remove('active');
+        button.setAttribute('aria-pressed', 'false');
+    });
+
+    filterProducts();
+});
 </script>
 <script src="js/cart.js"></script>
 </body>

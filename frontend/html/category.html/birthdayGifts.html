@@ -78,41 +78,66 @@ Our curated collection makes choosing the right birthday present effortless.</p>
     </div> 
 </section>
 
-<!-- Women's Product Categories Bar -->
-<section class="product-categories women-categories">
-  <div class="category">
-    <img src="assets/birthdaygifts/blanket.jpeg" alt="Beauty">
-    <span class="hover-text">Blankets</span>
-  </div>
-  <div class="category">
-    <img src="assets/birthdaygifts/game.jpeg" alt="Jewelry">
-    <span class="hover-text">Games</span>
-  </div>
-  <div class="category">
-    <img src="assets/birthdaygifts/journel.jpeg" alt="Handbag">
-    <span class="hover-text">Journels</span>
-  </div>
-  <div class="category">
-    <img src="assets/birthdaygifts/lamp.jpeg" alt="Perfume">
-    <span class="hover-text">Lamps</span>
-  </div>
-  <div class="category">
-    <img src="assets/birthdaygifts/musicbox.jpeg" alt="Candles">
-    <span class="hover-text">Music Box</span>
-  </div>
+
+<!-- Birthday Product Categories -->
+<section class="product-categories birthday-categories">
+
+    <button class="category" type="button" data-category="blankets" aria-pressed="false">
+        <img src="assets/birthdaygifts/blanket.jpeg" alt="Blankets">
+        <span class="hover-text">Blankets</span>
+    </button>
+
+    <button class="category" type="button" data-category="games" aria-pressed="false">
+        <img src="assets/birthdaygifts/game.jpeg" alt="Games">
+        <span class="hover-text">Games</span>
+    </button>
+
+    <button class="category" type="button" data-category="journals" aria-pressed="false">
+        <img src="assets/birthdaygifts/journel.jpeg" alt="Journals">
+        <span class="hover-text">Journals</span>
+    </button>
+
+    <button class="category" type="button" data-category="lamps" aria-pressed="false">
+        <img src="assets/birthdaygifts/lamp.jpeg" alt="Lamps">
+        <span class="hover-text">Lamps</span>
+    </button>
+
+    <button class="category" type="button" data-category="music-box" aria-pressed="false">
+        <img src="assets/birthdaygifts/musicbox.jpeg" alt="Music Box">
+        <span class="hover-text">Music Box</span>
+    </button>
+
 </section>
 
 
     <!-- Search Bar -->
 <section class="search-section py-3 bg-light text-center">
-    <input type="text" id="productSearch" placeholder="Search for gifts..." class="form-control w-50 mx-auto">
+    <input type="text" id="productSearch"
+        placeholder="Search for gifts..."
+        class="form-control w-50 mx-auto">
+
+    <div class="filter-controls mt-3 d-flex justify-content-center gap-3">
+        <select id="priceFilter" class="form-select w-auto">
+            <option value="all">All Prices</option>
+            <option value="under-500">Under ₹500</option>
+            <option value="500-999">₹500 – ₹999</option>
+            <option value="1000-2000">₹1,000 – ₹2,000</option>
+            <option value="above-2000">Above ₹2,000</option>
+        </select>
+
+        <button type="button" id="clearFilters"
+            class="btn btn-outline-secondary">
+            Clear All Filters
+        </button>
+    </div>
 </section>
 
 
     <div class="album py-5 light-pink-bg"> 
         <div class="container"> 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"> 
-                <div class="col"> <div class="card shadow-sm"> 
+                <div class="col" data-category="music-box"> 
+                    <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/musicbox.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
                         <p><strong>Personalized Music Box</strong></p> 
@@ -128,7 +153,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="other"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/perfume.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                      <div class="card-body">
@@ -143,7 +168,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="blankets"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/blanket.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -158,7 +183,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="other"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/tumbler.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -173,7 +198,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="games"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/game.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -188,7 +213,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="lamps"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/lamp.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -203,7 +228,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="other"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/plant.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -218,7 +243,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="journals"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/journel.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -233,7 +258,7 @@ Our curated collection makes choosing the right birthday present effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="other"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/birthdaygifts/pen.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
@@ -292,25 +317,99 @@ Our curated collection makes choosing the right birthday present effortless.</p>
             <p>&copy; 2025 GiftMyWay. All rights reserved.</p>
         </div>
     </footer>
-
 <script>
-    const searchInput = document.getElementById('productSearch');
-    const productCards = document.querySelectorAll('.album .col');
+const searchInput = document.getElementById('productSearch');
+const productCards = document.querySelectorAll('.album .col');
+const categoryButtons = document.querySelectorAll('.birthday-categories .category');
+const priceFilter = document.getElementById('priceFilter');
+const clearFilters = document.getElementById('clearFilters');
 
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
+let selectedCategory = 'all';
 
-        productCards.forEach(card => {
-            const productName = card.querySelector('p strong').textContent.toLowerCase();
-            const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+// Main filtering function
+function filterProducts() {
+    const query = searchInput.value.toLowerCase().trim();
+    const selectedPrice = priceFilter.value;
 
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
-        });
+    productCards.forEach(card => {
+        const productName = card.querySelector('p strong').textContent.toLowerCase();
+        const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+        const category = card.dataset.category;
+
+        const priceText = card.querySelector('.btn-group small').textContent;
+        const price = Number(priceText.replace(/[^\d.]/g, ''));
+
+        // Search filter
+        const matchesSearch =
+            productName.includes(query) ||
+            productDesc.includes(query);
+
+        // Category filter
+        const matchesCategory =
+            selectedCategory === 'all' ||
+            category === selectedCategory;
+
+        // Price filter
+        let matchesPrice = true;
+
+        if (selectedPrice === 'under-500') {
+            matchesPrice = price < 500;
+        } else if (selectedPrice === '500-999') {
+            matchesPrice = price >= 500 && price < 1000;
+        } else if (selectedPrice === '1000-2000') {
+            matchesPrice = price >= 1000 && price <= 2000;
+        } else if (selectedPrice === 'above-2000') {
+            matchesPrice = price > 2000;
+        }
+
+        card.style.display =
+            matchesSearch && matchesCategory && matchesPrice
+                ? ''
+                : 'none';
     });
+}
+
+// Category selection and deselection
+categoryButtons.forEach(button => {
+    button.addEventListener('click', function () {
+        const category = this.dataset.category;
+
+        if (selectedCategory === category) {
+            selectedCategory = 'all';
+        } else {
+            selectedCategory = category;
+        }
+
+        categoryButtons.forEach(btn => {
+            const isSelected = btn.dataset.category === selectedCategory;
+
+            btn.classList.toggle('active', isSelected);
+            btn.setAttribute('aria-pressed', isSelected);
+        });
+
+        filterProducts();
+    });
+});
+
+// Search filter
+searchInput.addEventListener('input', filterProducts);
+
+// Price filter
+priceFilter.addEventListener('change', filterProducts);
+
+// Clear all filters
+clearFilters.addEventListener('click', function () {
+    searchInput.value = '';
+    priceFilter.value = 'all';
+    selectedCategory = 'all';
+
+    categoryButtons.forEach(button => {
+        button.classList.remove('active');
+        button.setAttribute('aria-pressed', 'false');
+    });
+
+    filterProducts();
+});
 </script>
 <script src="js/cart.js"></script>
 </body>

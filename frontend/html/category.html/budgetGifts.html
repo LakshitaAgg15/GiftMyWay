@@ -77,42 +77,66 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
         </div>
     </div> 
 </section>
+<!-- Budget Gift Categories -->
+<section class="product-categories budget-categories">
 
-<!-- Women's Product Categories Bar -->
-<section class="product-categories women-categories">
-  <div class="category">
-    <img src="assets/anniversaryGifts/download (5).webp" alt="Beauty">
-    <span class="hover-text">Cute Mugs</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/OIP (4).webp" alt="Jewelry">
-    <span class="hover-text">Scented Candle</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/download (6).webp" alt="Handbag">
-    <span class="hover-text">Succulent Plants</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/OIP (5).webp" alt="Perfume">
-    <span class="hover-text">Stationery Set</span>
-  </div>
-  <div class="category">
-    <img src="assets/anniversaryGifts/OIP (6).webp" alt="Candles">
-    <span class="hover-text">Photo Frames </span>
-  </div>
+    <button class="category" type="button" data-category="mugs" aria-pressed="false">
+        <img src="assets/anniversaryGifts/download (5).webp" alt="Cute Mugs">
+        <span class="hover-text">Cute Mugs</span>
+    </button>
+
+    <button class="category" type="button" data-category="candles" aria-pressed="false">
+        <img src="assets/anniversaryGifts/OIP (4).webp" alt="Scented Candle">
+        <span class="hover-text">Scented Candle</span>
+    </button>
+
+    <button class="category" type="button" data-category="plants" aria-pressed="false">
+        <img src="assets/anniversaryGifts/download (6).webp" alt="Succulent Plants">
+        <span class="hover-text">Succulent Plants</span>
+    </button>
+
+    <button class="category" type="button" data-category="stationery" aria-pressed="false">
+        <img src="assets/anniversaryGifts/OIP (5).webp" alt="Stationery Set">
+        <span class="hover-text">Stationery Set</span>
+    </button>
+
+    <button class="category" type="button" data-category="frames" aria-pressed="false">
+        <img src="assets/anniversaryGifts/OIP (6).webp" alt="Photo Frames">
+        <span class="hover-text">Photo Frames</span>
+    </button>
+
 </section>
+
 
 
     <!-- Search Bar -->
 <section class="search-section py-3 bg-light text-center">
-    <input type="text" id="productSearch" placeholder="Search for gifts..." class="form-control w-50 mx-auto">
+    <input type="text" id="productSearch"
+        placeholder="Search for gifts..."
+        class="form-control w-50 mx-auto">
+
+    <div class="filter-controls mt-3 d-flex justify-content-center gap-3">
+        <select id="priceFilter" class="form-select w-auto">
+            <option value="all">All Prices</option>
+            <option value="under-500">Under ₹500</option>
+            <option value="500-999">₹500 – ₹999</option>
+            <option value="1000-2000">₹1,000 – ₹2,000</option>
+            <option value="above-2000">Above ₹2,000</option>
+        </select>
+
+        <button type="button" id="clearFilters"
+            class="btn btn-outline-secondary">
+            Clear All Filters
+        </button>
+    </div>
 </section>
 
 
     <div class="album py-5 light-pink-bg"> 
         <div class="container"> 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"> 
-                <div class="col"> <div class="card shadow-sm"> 
+                <div class="col" data-category="mugs"> 
+                    <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download (5).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
                         <p><strong>Cute Mugs</strong></p> 
@@ -131,7 +155,7 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="candles"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/OIP (4).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                      <div class="card-body">
@@ -147,7 +171,7 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="plants"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download (6).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -165,7 +189,7 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="stationery"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/OIP (5).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -183,7 +207,7 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="frames"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/OIP (6).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -200,7 +224,7 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="other"> 
                 <div class="card shadow-sm"> 
                     <img src="assets/anniversaryGifts/download (7).webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -266,23 +290,81 @@ Our curated collection makes thoughtful gifting easy and affordable.</p>
     </footer>
 
 <script>
-    const searchInput = document.getElementById('productSearch');
-    const productCards = document.querySelectorAll('.album .col');
+const searchInput = document.getElementById('productSearch');
+const productCards = document.querySelectorAll('.album .col');
+const categoryButtons = document.querySelectorAll('.budget-categories .category');
+const priceFilter = document.getElementById('priceFilter');
+const clearFilters = document.getElementById('clearFilters');
 
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
+let selectedCategory = 'all';
 
-        productCards.forEach(card => {
-            const productName = card.querySelector('p strong').textContent.toLowerCase();
-            const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+function filterProducts() {
+    const query = searchInput.value.toLowerCase().trim();
+    const selectedPrice = priceFilter.value;
 
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
-        });
+    productCards.forEach(card => {
+        const productName = card.querySelector('p strong').textContent.toLowerCase();
+        const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+        const category = card.dataset.category;
+
+        const priceText = card.querySelector('.btn-group small').textContent;
+        const price = Number(priceText.replace(/[^\d.]/g, ''));
+
+        const matchesSearch =
+            productName.includes(query) || productDesc.includes(query);
+
+        const matchesCategory =
+            selectedCategory === 'all' || category === selectedCategory;
+
+        let matchesPrice = true;
+
+        if (selectedPrice === 'under-500') {
+            matchesPrice = price < 500;
+        } else if (selectedPrice === '500-999') {
+            matchesPrice = price >= 500 && price < 1000;
+        } else if (selectedPrice === '1000-2000') {
+            matchesPrice = price >= 1000 && price <= 2000;
+        } else if (selectedPrice === 'above-2000') {
+            matchesPrice = price > 2000;
+        }
+
+        card.style.display =
+            matchesSearch && matchesCategory && matchesPrice ? '' : 'none';
     });
+}
+
+categoryButtons.forEach(button => {
+    button.addEventListener('click', function () {
+        const category = this.dataset.category;
+
+        selectedCategory =
+            selectedCategory === category ? 'all' : category;
+
+        categoryButtons.forEach(btn => {
+            const isSelected = btn.dataset.category === selectedCategory;
+            btn.classList.toggle('active', isSelected);
+            btn.setAttribute('aria-pressed', isSelected);
+        });
+
+        filterProducts();
+    });
+});
+
+searchInput.addEventListener('input', filterProducts);
+priceFilter.addEventListener('change', filterProducts);
+
+clearFilters.addEventListener('click', function () {
+    searchInput.value = '';
+    priceFilter.value = 'all';
+    selectedCategory = 'all';
+
+    categoryButtons.forEach(button => {
+        button.classList.remove('active');
+        button.setAttribute('aria-pressed', 'false');
+    });
+
+    filterProducts();
+});
 </script>
 
 <script src="js/cart.js"></script>

@@ -83,39 +83,57 @@ Our curated collection makes choosing the right gift effortless.</p>
 
 <!-- Kids' Product Categories Bar -->
 <section class="product-categories kids-categories">
-  <div class="category">
-    <img src="../assets/children_gifts/blocks.webp" alt="Toys">
-    <span class="hover-text">Toys</span>
-  </div>
-  <div class="category">
-    <img src="../assets/children_gifts/puzzles.webp" alt="Puzzles">
-    <span class="hover-text">Puzzles</span>
-  </div>
-  <div class="category">
-    <img src="../assets/children_gifts/books.webp" alt="Books">
-    <span class="hover-text">Books</span>
-  </div>
-  <div class="category">
-    <img src="../assets/children_gifts/craftbox.webp" alt="School Supplies">
-    <span class="hover-text">Craft</span>
-  </div>
-  <div class="category">
-    <img src="../assets/children_gifts/sports.webp" alt="Games">
-    <span class="hover-text">Sports</span>
-  </div>
+    <button class="category" type="button" data-category="toys" aria-pressed="false">
+        <img src="../assets/children_gifts/blocks.webp" alt="Toys">
+        <span class="hover-text">Toys</span>
+    </button>
+
+    <button class="category" type="button" data-category="puzzles" aria-pressed="false">
+        <img src="../assets/children_gifts/puzzles.webp" alt="Puzzles">
+        <span class="hover-text">Puzzles</span>
+    </button>
+
+    <button class="category" type="button" data-category="books" aria-pressed="false">
+        <img src="../assets/children_gifts/books.webp" alt="Books">
+        <span class="hover-text">Books</span>
+    </button>
+
+    <button class="category" type="button" data-category="craft" aria-pressed="false">
+        <img src="../assets/children_gifts/craftbox.webp" alt="Craft">
+        <span class="hover-text">Craft</span>
+    </button>
+
+    <button class="category" type="button" data-category="sports" aria-pressed="false">
+        <img src="../assets/children_gifts/sports.webp" alt="Sports">
+        <span class="hover-text">Sports</span>
+    </button>
 </section>
 
 
     <!-- Search Bar -->
 <section class="search-section py-3 bg-light text-center">
     <input type="text" id="productSearch" placeholder="Search for gifts..." class="form-control w-50 mx-auto">
+    <div class="filter-controls mt-3 d-flex justify-content-center gap-3">
+        <select id="priceFilter" class="form-select w-auto">
+            <option value="all">All Prices</option>
+            <option value="under-500">Under ₹500</option>
+            <option value="500-999">₹500 – ₹999</option>
+            <option value="1000-2000">₹1,000 – ₹2,000</option>
+            <option value="above-2000">Above ₹2,000</option>
+        </select>
+
+        <button type="button" id="clearFilters" class="btn btn-outline-secondary">
+            Clear All Filters
+        </button>
+    </div>
 </section>
 
 
     <div class="album py-5 light-pink-bg"> 
         <div class="container"> 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"> 
-                <div class="col"> <div class="card shadow-sm"> 
+                <div class="col" data-category="toys"> 
+                    <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/tablet.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
                         <p><strong>Educational Tablet</strong></p> 
@@ -131,7 +149,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="craft"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/kit.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                      <div class="card-body">
@@ -146,7 +164,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div>
-            <div class="col"> 
+            <div class="col" data-category="puzzles"> 
               <div class="card shadow-sm"> 
                   <img src="../assets/children_gifts/7in1.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                    <div class="card-body">
@@ -161,7 +179,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                   </div> 
               </div> 
           </div> 
-          <div class="col"> 
+          <div class="col" data-category="puzzles"> 
             <div class="card shadow-sm"> 
                 <img src="../assets/children_gifts/monopoly.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                  <div class="card-body">
@@ -176,7 +194,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                 </div> 
             </div> 
         </div>
-        <div class="col"> 
+        <div class="col" data-category="toys"> 
           <div class="card shadow-sm"> 
               <img src="../assets/children_gifts/lego.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                <div class="card-body">
@@ -191,7 +209,7 @@ Our curated collection makes choosing the right gift effortless.</p>
               </div> 
           </div> 
       </div>
-      <div class="col"> 
+      <div class="col" data-category="puzzles"> 
         <div class="card shadow-sm"> 
             <img src="../assets/children_gifts/brainvita.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
              <div class="card-body">
@@ -206,7 +224,7 @@ Our curated collection makes choosing the right gift effortless.</p>
             </div> 
         </div> 
     </div>
-    <div class="col"> 
+    <div class="col" data-category="puzzles"> 
       <div class="card shadow-sm"> 
           <img src="../assets/children_gifts/wood.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
            <div class="card-body">
@@ -221,7 +239,7 @@ Our curated collection makes choosing the right gift effortless.</p>
           </div> 
       </div> 
   </div>
-  <div class="col"> 
+  <div class="col" data-category="books"> 
     <div class="card shadow-sm"> 
         <img src="../assets/children_gifts/geronimo.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
          <div class="card-body">
@@ -236,7 +254,7 @@ Our curated collection makes choosing the right gift effortless.</p>
         </div> 
     </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="books" > 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/bookmark.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -251,7 +269,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="books">  
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/book4.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -266,7 +284,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="craft"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/loom.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -281,7 +299,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="craft"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/paper.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -296,7 +314,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="craft"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/tatoo.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -311,7 +329,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="sports"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/bowling.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -326,7 +344,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="sports"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/cricket.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -341,7 +359,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="sports"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/badminton.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -356,7 +374,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="sports"> 
   <div class="card shadow-sm"> 
       <img src="../assets/children_gifts/hockey.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -371,7 +389,7 @@ Our curated collection makes choosing the right gift effortless.</p>
       </div> 
   </div> 
 </div>
-            <div class="col"> 
+            <div class="col" data-category="toys"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/blocks.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -386,7 +404,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="toys"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/plush.jpeg" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -401,7 +419,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="toys"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/stemkit.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -416,7 +434,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="books">  
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/books.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -431,7 +449,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="craft"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/craftbox.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -446,7 +464,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="sports"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/sports.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -461,7 +479,7 @@ Our curated collection makes choosing the right gift effortless.</p>
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="puzzles"> 
                 <div class="card shadow-sm"> 
                     <img src="../assets/children_gifts/puzzles.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
@@ -521,22 +539,92 @@ Our curated collection makes choosing the right gift effortless.</p>
         </div>
     </footer>
 <script>
-    const searchInput = document.getElementById('productSearch');
+        const searchInput = document.getElementById('productSearch');
     const productCards = document.querySelectorAll('.album .col');
+    const categoryButtons = document.querySelectorAll('.kids-categories .category');
+    const priceFilter = document.getElementById('priceFilter');
+    const clearFilters = document.getElementById('clearFilters');
 
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
+    let selectedCategory = 'all';
+
+    // Main filtering function
+    function filterProducts() {
+        const query = searchInput.value.toLowerCase();
+        const selectedPrice = priceFilter.value;
 
         productCards.forEach(card => {
             const productName = card.querySelector('p strong').textContent.toLowerCase();
             const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+            const category = card.dataset.category;
 
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
+            const priceText = card.querySelector('.btn-group small').textContent;
+            const price = Number(priceText.replace(/[^\d.]/g, ''));
+
+            const matchesSearch =
+                productName.includes(query) || productDesc.includes(query);
+
+            const matchesCategory =
+                selectedCategory === 'all' || category === selectedCategory;
+
+            let matchesPrice = true;
+
+            if (selectedPrice === 'under-500') {
+                matchesPrice = price < 500;
+            } else if (selectedPrice === '500-999') {
+                matchesPrice = price >= 500 && price < 1000;
+            } else if (selectedPrice === '1000-2000') {
+                matchesPrice = price >= 1000 && price <= 2000;
+            } else if (selectedPrice === 'above-2000') {
+                matchesPrice = price > 2000;
             }
+
+            card.style.display =
+                matchesSearch && matchesCategory && matchesPrice
+                    ? ''
+                    : 'none';
         });
+    }
+
+    // Category selection
+    categoryButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            const category = this.dataset.category;
+
+            if (selectedCategory === category) {
+                selectedCategory = 'all';
+            } else {
+                selectedCategory = category;
+            }
+
+            categoryButtons.forEach(btn => {
+                const isSelected = btn.dataset.category === selectedCategory;
+
+                btn.classList.toggle('active', isSelected);
+                btn.setAttribute('aria-pressed', isSelected);
+            });
+
+            filterProducts();
+        });
+    });
+
+    // Search
+    searchInput.addEventListener('input', filterProducts);
+
+    // Price filter
+    priceFilter.addEventListener('change', filterProducts);
+
+    // Clear all filters
+    clearFilters.addEventListener('click', function () {
+        searchInput.value = '';
+        priceFilter.value = 'all';
+        selectedCategory = 'all';
+
+        categoryButtons.forEach(button => {
+            button.classList.remove('active');
+            button.setAttribute('aria-pressed', 'false');
+        });
+
+        filterProducts();
     });
 </script>
 <script src="../js/cart.js"></script>

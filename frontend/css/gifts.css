@@ -696,3 +696,47 @@ html, body {
 }
 
 
+/* Selected category */
+.product-categories .category.active img {
+    opacity: 25%;
+    transform: scale(1.1);
+}
+
+.product-categories .category.active .hover-text {
+    opacity: 1;
+}
+
+.product-categories .category:focus-visible {
+    outline: 3px solid #ff6f61;
+    outline-offset: 5px;
+}
+.product-categories .category.active {
+    border: 2px solid #6a6b75;
+    border-radius: 50%;
+    background-color: #ffe4ec;
+    transform: scale(1.05);
+}
+
+.product-categories .category {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.women-categories .category {
+    cursor: pointer;
+    border: 2px solid transparent;
+    background: transparent;
+}
+
+.women-categories .category.active {
+    border: 2px solid #6a6b75;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(191, 94, 123, 0.4);
+}
+.product-categories .category {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.product-categories .category img {
+    border-radius: 50%;
+}
