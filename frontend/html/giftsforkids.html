@@ -17,56 +17,48 @@
 <link rel="manifest" href="../assets/favicon_io/site.webmanifest">
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <header>
-      <nav class="navbar">
+    
+<!-- Navigation Bar -->
+<header>
+    <nav class="navbar">
+
         <div class="logo">
-          <img src="../images/giftLogo.png" id="giftLogo" alt="Gift" />
-          <h1 class="site-name">
-            <a href="../../index.html">GiftMyWay</a>
-          </h1>
+            <img src="../images/giftLogo.png" id="giftLogo" alt="Gift">
+            <h1 class="site-name">
+                <a href="../../index.html">GiftMyWay</a>
+            </h1>
         </div>
+
+        <!-- Desktop Navigation -->
         <ul class="nav-links desktop-menu">
-          <li>
-            <a href="../../index.html">Home</a>
-          </li>
-          <li>
-            <a href="./dashboard.html">Dashboard</a>
-          </li>
-          <li>
-            <a href="#">Gift By Type</a>
-          </li>
-          <li>
-            <a href="./cart.html">Cart</a>
-          </li>
-          <li>
-            <a href="./aboutus.html">About Us</a>
-          </li>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="#">Gift By Type</a></li>
+            <li><a href="./cart.html">Cart</a></li>
+            <li><a href="./aboutus.html">About Us</a></li>
         </ul>
+
+        <!-- Mobile Navigation -->
         <ul class="nav-links mobile-menu" id="mobileMenu">
-          <li>
-            <a href="../../index.html">Home</a>
-          </li>
-          <li>
-            <a href="./dashboard.html">Dashboard</a>
-          </li>
-          <li>
-            <a href="#">Gift By Type</a>
-          </li>
-          <li>
-            <a href="./cart.html">Cart</a>
-          </li>
-          <li>
-            <a href="./aboutus.html">About Us</a>
-          </li>
-          <input type="text" id="searchMenu" placeholder="Search products..." />
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="#">Gift By Type</a></li>
+            <li><a href="./cart.html">Cart</a></li>
+            <li><a href="./aboutus.html">About Us</a></li>
         </ul>
-        <div class="right-side">
-          <input type="text" id="search" placeholder="Search products..." />
-          <div id="menu"><i class="fa-solid fa-bars"></i></div>
-        </div>
-      </nav>
-    </header>
+
+        <!-- Search -->
+<div class="right-side">
+    <input type="text" id="search" placeholder="Search products...">
+
+    <div id="menu">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</div>
+
+    </nav>
+</header>
+
     
     
 
@@ -521,24 +513,33 @@ Our curated collection makes choosing the right gift effortless.</p>
         </div>
     </footer>
 <script>
-    const searchInput = document.getElementById('productSearch');
-    const productCards = document.querySelectorAll('.album .col');
+    
+document.addEventListener("DOMContentLoaded", function () {
 
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
+    // SEARCH FUNCTIONALITY
+    const searchInput = document.getElementById("productSearch");
+    const productCards = document.querySelectorAll(".album .col");
 
-        productCards.forEach(card => {
-            const productName = card.querySelector('p strong').textContent.toLowerCase();
-            const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
+    if (searchInput) {
+        searchInput.addEventListener("input", function () {
+            const query = this.value.toLowerCase();
 
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
+            productCards.forEach(card => {
+                const name = card.querySelector("p strong")?.textContent.toLowerCase() || "";
+                const description = card.querySelector(".card-text")?.textContent.toLowerCase() || "";
+
+                card.style.display =
+                    name.includes(query) || description.includes(query)
+                    ? "block"
+                    : "none";
+            });
         });
-    });
+    }
+
+});
+
 </script>
+<script src="../js/homepage.js"></script>
 <script src="../js/cart.js"></script>
 
 </body>

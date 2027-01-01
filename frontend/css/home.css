@@ -212,6 +212,27 @@ header {
               rgba(8, 78, 121, 0.5) 0 4px 12px inset;
 }
 
+/* Modern Theme Toggle Button */
+#themeToggle {
+    background: linear-gradient(135deg, #ff8a80, #e85d75);
+    border: none;
+    border-radius: 12px;
+    width: 48px;
+    height: 42px;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px rgba(232, 93, 117, 0.3);
+    transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(232, 93, 117, 0.5);
+}
+
 #menu {
   color: var(--secondary-color);
   font-size: 2rem;
@@ -1464,4 +1485,211 @@ header {
 html, body {
   margin: 0;
   padding: 0;
+}
+/* Dark Theme */
+body.dark-theme {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.dark-theme header,
+body.dark-theme .navbar {
+  background-color: #1e1e1e;
+}
+
+body.dark-theme .site-name a,
+body.dark-theme .nav-links a {
+  color: #f5f5f5;
+}
+
+body.dark-theme .right-side input {
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark-theme .right-side input::placeholder {
+  color: #ccc;
+}
+
+body.dark-theme #themeToggle {
+  background-color: #333;
+  color: #fff;
+  border-color: #f5f5f5;
+}
+
+/* Additional Dark Theme - Homepage Sections */
+
+body.dark-theme .gift-category-section {
+    background: #121212;
+}
+
+body.dark-theme .category-title {
+    color: #f5f5f5;
+}
+
+body.dark-theme .cat-label {
+    color: #e0e0e0;
+}
+
+body.dark-theme .gift-section {
+    background-color: #1b1b1b;
+    border-bottom-color: #444;
+}
+
+body.dark-theme .gift-section h2 {
+    color: #f5f5f5;
+}
+
+body.dark-theme .gift-card {
+    background-color: #292929;
+    border-color: #444;
+    color: #f5f5f5;
+}
+
+body.dark-theme .gift-card h3,
+body.dark-theme .gift-card p {
+    color: #f5f5f5;
+}
+
+/* =========================================
+   DARK THEME - REMAINING HOMEPAGE SECTIONS
+   ========================================= */
+
+/* Customize Your Gift */
+body.dark-theme .customize-section {
+    background: #121212;
+}
+
+body.dark-theme .customize-card {
+    background: #292929;
+    color: #f5f5f5;
+    border-color: #444;
+}
+
+body.dark-theme .customize-card h2,
+body.dark-theme .customize-card p {
+    color: #f5f5f5;
+}
+
+/* Testimonials */
+body.dark-theme #testimonials {
+    background: #121212;
+}
+
+body.dark-theme #testimonials h2 {
+    color: #f5f5f5;
+}
+
+body.dark-theme .testimonial-card {
+    background: #292929;
+    border-color: #444;
+    color: #f5f5f5;
+}
+
+body.dark-theme .testimonial-text,
+body.dark-theme .testimonial-author h4,
+body.dark-theme .testimonial-author p {
+    color: #e0e0e0;
+}
+
+/* Contact Section */
+body.dark-theme .contact-section {
+    background: #121212;
+}
+
+body.dark-theme .contact-title,
+body.dark-theme .contact-desc {
+    color: #f5f5f5;
+}
+
+body.dark-theme .contact-form {
+    background: #292929;
+    border-color: #444;
+}
+
+body.dark-theme .contact-form input,
+body.dark-theme .contact-form textarea {
+    background: #1e1e1e;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-theme .contact-form input::placeholder,
+body.dark-theme .contact-form textarea::placeholder {
+    color: #bbb;
+}
+
+/* Footer */
+body.dark-theme .site-footer {
+    background: #171717;
+    color: #f5f5f5;
+}
+
+body.dark-theme .footer-column h3,
+body.dark-theme .footer-column p,
+body.dark-theme .footer-column ul li,
+body.dark-theme .footer-column ul li a,
+body.dark-theme .footer-bottom p {
+    color: #e0e0e0;
+}
+/* Dark Theme - Product Categories */
+
+body.dark-theme .category-section {
+    background-color: #121212;
+}
+
+body.dark-theme .category-section h1 {
+    color: #f5f5f5;
+}
+
+body.dark-theme .category-card {
+    background-color: #292929;
+    border-color: #444;
+    color: #f5f5f5;
+}
+
+body.dark-theme .category-card h2 {
+    color: #f5f5f5;
+}
+
+body.dark-theme .category-card:hover {
+    background-color: #383838;
+}
+/* Dark Theme - Contact Form Dropdown */
+
+body.dark-theme .contact-form select {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+body.dark-theme .contact-form select option {
+    background-color: #292929;
+    color: #ffffff;
+}
+/* Remove box effects from navbar in dark mode */
+body.dark-theme .nav-links li {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 5px 7px;
+}
+
+body.dark-theme .nav-links li a {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #ffffff !important;
+    outline: none !important;
+}
+
+body.dark-theme .nav-links li:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    transform: translateY(-3px);
+}
+
+body.dark-theme .nav-links li a:hover {
+    color: #ffffff !important;
 }

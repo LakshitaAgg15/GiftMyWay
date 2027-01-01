@@ -63,9 +63,10 @@
           <input type="text" id="searchMenu" placeholder="Search products..." />
         </ul>
         <div class="right-side">
-          <input type="text" id="search" placeholder="Search products..." />
-          <div id="menu"><i class="fa-solid fa-bars"></i></div>
-        </div>
+    <input type="text" id="search" placeholder="Search products..." />
+
+    <div id="menu"><i class="fa-solid fa-bars"></i></div>
+</div>
       </nav>
     </header>
 
@@ -177,7 +178,13 @@
         <p>&copy; 2025 GiftMyWay. All rights reserved.</p>
       </div>
     </footer>
+    <script>
+    const savedTheme = localStorage.getItem("theme") || "light";
 
+    if (savedTheme === "dark") {
+        document.body.classList.add("dark-theme");
+    }
+</script>
     <script src="../js/homepage.js"></script>
     <script src="../js/customize.js" defer></script>
   </body>

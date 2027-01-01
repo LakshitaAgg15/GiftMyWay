@@ -668,3 +668,59 @@ header {
   animation: sparkle 2s ease infinite;
   pointer-events: none;
 }
+
+/* =====================================
+   ABOUT US PAGE - DARK MODE
+===================================== */
+
+body.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Our Story */
+body.dark-theme .about-section {
+    background: linear-gradient(135deg, #181818, #222222, #292929);
+}
+
+body.dark-theme .about-text p {
+    color: #eeeeee;
+}
+
+/* Mission and Vision */
+body.dark-theme .mission-vision {
+    background: #181818;
+}
+
+body.dark-theme .mv-card {
+    background: #292929;
+    border: 1px solid #444444;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .mv-card p {
+    color: #eeeeee;
+}
+
+body.dark-theme .mv-card h3 {
+    color: #ff829b;
+}
+
+/* Call to Action */
+body.dark-theme .cta-section {
+    background: #222222;
+    color: #ffffff;
+}
+
+body.dark-theme .cta-section p {
+    color: #eeeeee;
+}
+
+/* Keep headings readable */
+body.dark-theme .about-text h2,
+body.dark-theme .mission-vision h2,
+body.dark-theme .cta-section h2 {
+    background: linear-gradient(90deg, #ff85b3, #ff4d6d, #ff6f91);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

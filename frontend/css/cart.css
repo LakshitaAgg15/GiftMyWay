@@ -127,3 +127,100 @@ body {
 .checkout-btn:hover {
   background: #333;
 }
+
+/* =====================================
+   CART PAGE DARK MODE
+===================================== */
+
+body.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Main cart container */
+body.dark-theme .cart-container {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Cart heading */
+body.dark-theme .cart-container h1 {
+    color: #ffffff;
+}
+
+/* Individual cart items */
+body.dark-theme #cart-items > div {
+    background-color: #292929 !important;
+    color: #ffffff;
+    border-color: #555 !important;
+}
+
+/* Product name and price */
+body.dark-theme #cart-items h5,
+body.dark-theme #cart-items p,
+body.dark-theme #cart-items span {
+    color: #ffffff;
+}
+
+/* Quantity buttons */
+body.dark-theme #cart-items button.btn-outline-secondary {
+    background-color: #383838;
+    color: #ffffff;
+    border-color: #777;
+}
+
+body.dark-theme #cart-items button.btn-outline-secondary:hover {
+    background-color: #555;
+}
+
+/* Total section */
+body.dark-theme .cart-summary {
+    border-top-color: #555;
+    color: #ffffff;
+}
+
+body.dark-theme .total-label,
+body.dark-theme #cart-total {
+    color: #ffffff;
+}
+
+/* Checkout button */
+body.dark-theme .checkout-btn {
+    background-color: #ffffff;
+    color: #121212;
+}
+
+body.dark-theme .checkout-btn:hover {
+    background-color: #dddddd;
+    color: #121212;
+}
+/* Cart navbar - remove 3D effects in dark mode */
+body.dark-theme .navbar .nav-links li,
+body.dark-theme .navbar .nav-links.desktop-menu li,
+body.dark-theme .navbar .nav-links.mobile-menu li {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    transform: none;
+}
+
+body.dark-theme .navbar .nav-links li a {
+    background: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+body.dark-theme .navbar .nav-links li a::before {
+    display: none !important;
+}
+
+body.dark-theme .navbar .nav-links li:hover,
+body.dark-theme .navbar .nav-links li a:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #ffffff !important;
+}
