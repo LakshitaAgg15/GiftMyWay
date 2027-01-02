@@ -83,38 +83,55 @@
 
 <!-- Product Categories Bar -->
 <section class="product-categories">
-  <div class="category">
+    <button class="category" type="button" data-category="wallet" aria-pressed="false">
     <img src="../assets/men_gifts/wallet_mengift.webp" alt="Wallet">
     <span class="hover-text">Wallet</span>
-  </div>
-  <div class="category">
+    </button> 
+    <button class="category" type="button" data-category="watch" aria-pressed="false">
     <img src="../assets/men_gifts/watch_mengift.webp" alt="Watch">
     <span class="hover-text">Watch</span>
-  </div>
-  <div class="category">
+    </button>
+  <button class="category" type="button" data-category="grooming-kit" aria-pressed="false">
     <img src="../assets/men_gifts/groomkit.webp" alt="Grooming Kit">
     <span class="hover-text">Grooming Kit</span>
-  </div>
-  <div class="category">
+  </button>
+   <button class="category" type="button" data-category="perfume" aria-pressed="false">
     <img src="../assets/men_gifts/perfume_mengift.webp" alt="Perfume">
     <span class="hover-text">Perfume</span>
-  </div>
-  <div class="category">
+  </button>
+    <button class="category" type="button" data-category="earbuds" aria-pressed="false">
     <img src="../assets/men_gifts/earphones_mengiftwebp.webp" alt="Earbuds">
     <span class="hover-text">Earbuds</span>
-  </div>
+  </button>
 </section>
 
     <!-- Search Bar -->
 <section class="search-section py-3 bg-light text-center">
     <input type="text" id="productSearch" placeholder="Search for gifts..." class="form-control w-50 mx-auto">
+      <!-- Price Filter -->
+    <div class="filter-controls mt-3 d-flex justify-content-center gap-3">
+
+        <select id="priceFilter" class="form-select w-auto">
+            <option value="all">All Prices</option>
+            <option value="under-500">Under ₹500</option>
+            <option value="500-999">₹500 – ₹999</option>
+            <option value="1000-2000">₹1,000 – ₹2,000</option>
+            <option value="above-2000">Above ₹2,000</option>
+        </select>
+
+        <button type="button" id="clearFilters"
+            class="btn btn-outline-secondary">
+            Clear All Filters
+        </button>
+
+    </div>
 </section>
 
 
     <div class="album py-5 light-pink-bg"> 
         <div class="container"> 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"> 
-                <div class="col"> <div class="card shadow-sm"> 
+                <div class="col" data-category="grooming-kit"> <div class="card shadow-sm"> 
                     <img src="../assets/men_gifts/groomkit.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body">
                         <p><strong>Grooming Kit</strong></p> 
@@ -130,7 +147,7 @@
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="wallet">
                 <div class="card shadow-sm"> 
                     <img src="../assets/men_gifts/wallet_mengift.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                      <div class="card-body">
@@ -145,7 +162,7 @@
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="perfume">
                 <div class="card shadow-sm"> 
                     <img src="../assets/men_gifts/perfume_mengift.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -160,7 +177,7 @@
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="watch">
                 <div class="card shadow-sm"> 
                     <img src="../assets/men_gifts/wallet_mengift.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -175,7 +192,7 @@
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="earbuds">
                 <div class="card shadow-sm"> 
                     <img src="../assets/men_gifts/earphones_mengiftwebp.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                     <div class="card-body"> 
@@ -235,7 +252,7 @@
                     </div> 
                 </div> 
             </div> 
-            <div class="col"> 
+            <div class="col" data-category="wallet"> 
               <div class="card shadow-sm"> 
                   <img src="../assets/men_gifts/mettalic.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                    <div class="card-body">
@@ -250,7 +267,7 @@
                   </div> 
               </div> 
           </div> 
-          <div class="col"> 
+          <div class="col" data-category="wallet">
             <div class="card shadow-sm"> 
                 <img src="../assets/men_gifts/big.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                  <div class="card-body">
@@ -265,7 +282,7 @@
                 </div> 
             </div> 
         </div> 
-        <div class="col"> 
+        <div class="col" data-category="wallet">
           <div class="card shadow-sm"> 
               <img src="../assets/men_gifts/purse.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
                <div class="card-body">
@@ -280,7 +297,7 @@
               </div> 
           </div> 
       </div> 
-      <div class="col"> 
+      <div class="col" data-category="wallet">
         <div class="card shadow-sm"> 
             <img src="../assets/men_gifts/minimal.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
              <div class="card-body">
@@ -295,7 +312,7 @@
             </div> 
         </div> 
     </div> 
-    <div class="col"> 
+    <div class="col" data-category="watch">
       <div class="card shadow-sm"> 
           <img src="../assets/men_gifts/gold watch.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
            <div class="card-body">
@@ -310,7 +327,7 @@
           </div> 
       </div> 
   </div> 
-  <div class="col"> 
+  <div class="col" data-category="watch">
     <div class="card shadow-sm"> 
         <img src="../assets/men_gifts/leather watch.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
          <div class="card-body">
@@ -325,7 +342,7 @@
         </div> 
     </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="watch"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/vintage.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -340,7 +357,7 @@
       </div> 
   </div> 
 </div> 
-<div class="col"> 
+<div class="col" data-category="watch"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/health.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -355,7 +372,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="grooming-kit"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/shaving.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -370,7 +387,7 @@
       </div> 
   </div> 
 </div>    
-<div class="col"> 
+<div class="col" data-category="grooming-kit"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/haircare.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -385,7 +402,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="grooming-kit"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/skin.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -400,7 +417,7 @@
       </div> 
   </div> 
 </div>  
-<div class="col"> 
+<div class="col" data-category="perfume"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/body.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -415,7 +432,7 @@
       </div> 
   </div> 
 </div>     
-<div class="col"> 
+<div class="col" data-category="perfume"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/attar.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -430,7 +447,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="perfume"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/luxury.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -460,7 +477,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="earbuds"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/ironman.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -475,7 +492,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col"  data-category="earbuds"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/headphone.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -490,7 +507,7 @@
       </div> 
   </div> 
 </div>
-<div class="col"> 
+<div class="col" data-category="earbuds"> 
   <div class="card shadow-sm"> 
       <img src="../assets/men_gifts/earphon.webp" alt="Gift Image" class="bd-placeholder-img card-img-top"style="height:225px; width:100%; object-fit:cover;"/>
        <div class="card-body">
@@ -565,27 +582,97 @@
         </div>
     </footer>
 
-      <script>
-    const searchInput = document.getElementById('productSearch');
-    const productCards = document.querySelectorAll('.album .col');
-
-    searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
-
-        productCards.forEach(card => {
-            const productName = card.querySelector('p strong').textContent.toLowerCase();
-            const productDesc = card.querySelector('.card-text').textContent.toLowerCase();
-
-            if(productName.includes(query) || productDesc.includes(query)){
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
-        });
-    });
-</script>
+     
 <script src="../js/cart.js"></script>
-    
+<script>
+    // Product filtering logic
+const productCards = document.querySelectorAll(".album .col");
+const searchInput = document.getElementById("productSearch");
+const priceFilter = document.getElementById("priceFilter");
+const categoryButtons = document.querySelectorAll(".product-categories .category");
+const clearFiltersButton = document.getElementById("clearFilters");
+let selectedCategory = "all";
+
+function filterProducts() {
+    const query = searchInput.value.trim().toLowerCase();
+    const priceRange = priceFilter.value;
+
+    productCards.forEach(card => {
+        const productName = card.querySelector("strong").textContent.toLowerCase();
+        const productDesc = card.querySelector(".card-text").textContent.toLowerCase();
+
+        const productPriceText = card.querySelector(".btn-group small").textContent;
+        const productPrice = Number(productPriceText.replace(/[^\d.]/g, ""));
+
+        const productCategory = card.dataset.category || "";
+
+        // Search matching
+        const matchesSearch =
+            productName.includes(query) || productDesc.includes(query);
+
+        // Category matching
+        const matchesCategory =
+            selectedCategory === "all" || productCategory === selectedCategory;
+            let matchesPrice = true;
+
+if (priceRange === "under-500") {
+    matchesPrice = productPrice < 500;
+} else if (priceRange === "500-999") {
+    matchesPrice = productPrice >= 500 && productPrice < 1000;
+} else if (priceRange === "1000-2000") {
+    matchesPrice = productPrice >= 1000 && productPrice <= 2000;
+} else if (priceRange === "above-2000") {
+    matchesPrice = productPrice > 2000;
+}
+const shouldDisplay = matchesSearch && matchesCategory && matchesPrice;
+
+card.classList.toggle("d-none", !shouldDisplay);
+    });
+}
+categoryButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const category = button.dataset.category;
+
+        if (selectedCategory === category) {
+            selectedCategory = "all";
+        } else {
+            selectedCategory = category;
+        }
+
+        categoryButtons.forEach(btn => {
+            const isActive = btn.dataset.category === selectedCategory;
+
+            btn.classList.toggle("active", isActive);
+            btn.setAttribute("aria-pressed", isActive);
+        });
+
+        filterProducts();
+    });
+});
+// Search products while typing
+searchInput.addEventListener("input", filterProducts);
+
+// Filter products when price range changes
+priceFilter.addEventListener("change", filterProducts);
+
+// Reset all filters
+clearFiltersButton.addEventListener("click", () => {
+    searchInput.value = "";
+    priceFilter.value = "all";
+    selectedCategory = "all";
+
+    categoryButtons.forEach(button => {
+        button.classList.remove("active");
+        button.setAttribute("aria-pressed", "false");
+    });
+
+    filterProducts();
+});
+
+// Display all products when page loads
+filterProducts();
+</script>
+
 </body>
 </html>
 
